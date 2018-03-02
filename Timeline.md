@@ -2,7 +2,7 @@
 
 ***
 # Major Events
-Prehistory (10,000+ – 7,500 BG) 
+## Prehistory (10,000+ – 7,500 BG) 
 
 The Fae live alone in a primal world that they can shape according to their desires. Life flourishes like it never has before, and never will again.
 
@@ -10,11 +10,11 @@ A gateway opens, allowing the gods to enter the world. With them comes the creat
 
 Humans begin to spread across Amaranth. The Fae are forced deeper and deeper into the forest.
 
-First Cities, First Wars (7,500 – 5,000 BG)
+## First Cities, First Wars (7,500 – 5,000 BG)
 
 A civil war between the gods nearly destroys humanity. The losing side are branded as demons and are banished to the underworld. The winning side retreats to bandage their wounds, leaving humanity to their own devices.
 
-The Chosen & the Golden Age (5,000 – 0 BG)
+##The Chosen & the Golden Age (5,000 – 0 BG)
 
 Divine energy lingers in the mortal realm, allowing mortals to transcend their mortality; magic reigns.
 
@@ -24,7 +24,7 @@ The mortals forge a weapon, the Bloodreaver, which they use to destroy both god 
 
 The god-bridge is shattered. The gods are dead. Civilization collapses. Humanity splinters.
 
-Rise of the Dominion (0 – 750 AG)
+##Rise of the Dominion (0 – 750 AG)
 
 New nations begin to coalesce around powerful leaders and any remaining natural resources.
 
@@ -42,7 +42,7 @@ Wars are fought between the hundreds of mini-empires spawned by the death of the
 
 Gradually, the city-states coalesce into four great powers: the Imperials, the Sandfarers, the Barbarian, and (what remains of) the Dominion.
 
-The Modern Age (750 AG – Present)
+##The Modern Age (750 AG – Present)
 
 Demons reappear once more. Unable to enter the mortal realm corporeally, they bridge the rift between the mortal and the nether realm by taking control of mortal vessels.
 
