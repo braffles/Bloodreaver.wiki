@@ -3,9 +3,9 @@
 * Nicknames: 
 * Gender: 
 * Age: 
-* Birth Place: [Rhotgarr](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
+* Birth Place: 
 * Species: 
-* Faction: [Jodhal](https://github.com/braffles/Bloodreaver/wiki/Jodhal)
+* Faction: [Sandwalker](https://github.com/braffles/Bloodreaver/wiki/Sandwalker)
 * Religion / Beliefs: 
 
 ## Physical Appearance
