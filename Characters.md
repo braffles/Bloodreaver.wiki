@@ -5,7 +5,7 @@
 * [Minor Characters](https://github.com/braffles/Bloodreaver/wiki/Minor-Characters)
 
 ***
-* [Greta](https://github.com/braffles/Bloodreaver/wiki/Greta)
+* [Jeera](https://github.com/braffles/Bloodreaver/wiki/Jeera)
 * [Skalla](https://github.com/braffles/Bloodreaver/wiki/Skalla)
 * [Drengar](https://github.com/braffles/Bloodreaver/wiki/Drengar)
 * [Serewyn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
