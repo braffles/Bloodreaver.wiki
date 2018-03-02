@@ -3,5 +3,5 @@
 * [Map](https://github.com/braffles/Bloodreaver/wiki/Map)
 * [Factions](https://github.com/braffles/Bloodreaver/wiki/Factions)
 * [Characters](https://github.com/braffles/Bloodreaver/wiki/Characters)
-* [Myth & Magic](https://github.com/braffles/Bloodreaver/wiki/Myth)
+* [Myth & Magic](https://github.com/braffles/Bloodreaver/wiki/Myth-&-Magic)
 * [Bestiary](https://github.com/braffles/Bloodreaver/wiki/Bestiary)
