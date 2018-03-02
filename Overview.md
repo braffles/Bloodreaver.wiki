@@ -2,6 +2,6 @@
 
 ***
 
-* World Overview
-* The Present Conflict
-* Timeline
+* [World Overview](https://github.com/braffles/Bloodreaver/wiki/World-Overview)
+* [The Present Conflict](https://github.com/braffles/Bloodreaver/wiki/The-Present-Conflict)
+* [Timeline](https://github.com/braffles/Bloodreaver/wiki/Timeline)
