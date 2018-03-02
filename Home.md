@@ -1,3 +1,4 @@
+
 Welcome to the Bloodreaver wiki!
 
-The following document is a work in progress, meant to flesh out the world of Bloodreaver, and inspire exciting new gameplay wherever possible. Names, events, backstories, and other details are all subject to change. Additionally, some sections of the document may not be appropriate for promotional use - in particular, anything that reveals what’s “really happening” behind the scenes. Please use discretion whenever surfacing the contents of this document to the public.
+The following document is a work in progress, meant to flesh out the world of Bloodreaver. Names, events, backstories, and other details are all subject to change, until it is made public. Bloodreaver is to be released serially, in podcast (and possibly online in text) format, and may be written collaboratively. This document should help us with world-building and maintaining consistency. It should be seen as a master document to track characters, factions, locations, and lore.
