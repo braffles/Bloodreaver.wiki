@@ -1,4 +1,4 @@
-![Bloodreaver](https://photos-6.dropbox.com/t/2/AAD2atEpvg-OrfZ6GUkWZ5m_bAF6uHW8f9ERbmluKKWHow/12/243679834/jpeg/32x32/1/_/1/2/BloodReaver.jpg/EJ2MqdoBGPS7DyAHKAc/fn_Ro_-ROCwmpJamAplUI-5VaT4ccukc3S3toSPS6us%2CIUZL02pQZe_ccdmA9nXNlMba5n8x1shWUuZM2N4pbYA?size=32x32&size_mode=5)
+![Bloodreaver](http://bryceraffle.com/wp-content/uploads/2018/03/BloodReaver.jpg)
 
 Welcome to the Bloodreaver wiki!
 
