@@ -7,5 +7,5 @@
 * [Timeline](https://github.com/braffles/Bloodreaver/wiki/Timeline)
 * [Map](https://github.com/braffles/Bloodreaver/wiki/Map)
 * [Characters](https://github.com/braffles/Bloodreaver/wiki/Characters)
-* [Mythology](https://github.com/braffles/Bloodreaver/wiki/Myth-and-Magic)
+* [Myth & Magic](https://github.com/braffles/Bloodreaver/wiki/Myth-&-Magic)
 * [Bestiary](https://github.com/braffles/Bloodreaver/wiki/Bestiary)
