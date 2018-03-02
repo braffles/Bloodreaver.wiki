@@ -19,7 +19,7 @@
 * [Dari](https://github.com/braffles/Bloodreaver/wiki/Dari)
 * [Penn](https://github.com/braffles/Bloodreaver/wiki/Penn)
 * [Vallamere](https://github.com/braffles/Bloodreaver/wiki/Vallamere)
-* [Lassidar](https://github.com/braffles/Bloodreaver/wiki/Lassidar)
+* [Darinor](https://github.com/braffles/Bloodreaver/wiki/Darinor)
 * [Khagas](https://github.com/braffles/Bloodreaver/wiki/Khagas)
 * [Blood Mage](https://github.com/braffles/Bloodreaver/wiki/Blood-Mage)
 * [God-King](https://github.com/braffles/Bloodreaver/wiki/God-King)
