@@ -1,7 +1,7 @@
-Home
-Overview
-Map
-Factions
-Characters
-Myth & Magic
-Bestiary
+* [Home](https://github.com/braffles/Bloodreaver/wiki/home)
+* [Overview](https://github.com/braffles/Bloodreaver/wiki/Overview)
+* [Map](https://github.com/braffles/Bloodreaver/wiki/Map)
+* [Factions](https://github.com/braffles/Bloodreaver/wiki/Factions)
+* [Characters](https://github.com/braffles/Bloodreaver/wiki/Characters)
+* [Myth & Magic](https://github.com/braffles/Bloodreaver/wiki/Myth)
+* [Bestiary](https://github.com/braffles/Bloodreaver/wiki/Bestiary)
