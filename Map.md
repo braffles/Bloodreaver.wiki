@@ -7,5 +7,5 @@ While the whole of the continent is mapped, there are many places that have been
 In many places there are ruins of ancient human empires from before the Godfall, and gates leading deep underground, where the bodies of gods are buried.
 
 ***
-* [Amaranth](https://github.com/braffles/Bloodreaver/wiki/Amaranth)
+* [Erandyll](https://github.com/braffles/Bloodreaver/wiki/Erandyll)
 * [Points of Interest](https://github.com/braffles/Bloodreaver/wiki/Points-Of-Interest)
