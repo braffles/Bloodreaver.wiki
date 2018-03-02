@@ -3,5 +3,5 @@
 ***
 
 * [World Overview](https://github.com/braffles/Bloodreaver/wiki/World-Overview)
-* [The Present Conflict](https://github.com/braffles/Bloodreaver/wiki/The-Present-Conflict)
+* [Factions](https://github.com/braffles/Bloodreaver/wiki/Factions)
 * [Timeline](https://github.com/braffles/Bloodreaver/wiki/Timeline)
