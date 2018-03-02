@@ -1,4 +1,4 @@
-* [Home](https://github.com/braffles/Bloodreaver/wiki/home)
+* [Home](https://github.com/braffles/Bloodreaver/wiki)
 * [Overview](https://github.com/braffles/Bloodreaver/wiki/Overview)
 * [Map](https://github.com/braffles/Bloodreaver/wiki/Map)
 * [Factions](https://github.com/braffles/Bloodreaver/wiki/Factions)
