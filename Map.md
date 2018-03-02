@@ -8,4 +8,4 @@ In many places there are ruins of ancient human empires from before the Godfall,
 
 ***
 * [Erandyll](https://github.com/braffles/Bloodreaver/wiki/Erandyll)
-* [Points of Interest](https://github.com/braffles/Bloodreaver/wiki/Points-Of-Interest)
+* [Countries](https://github.com/braffles/Bloodreaver/wiki/Points-Of-Interest)
