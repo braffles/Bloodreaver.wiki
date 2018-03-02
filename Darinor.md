@@ -1,13 +1,32 @@
-## Name
+## Basics
+* Name: 
+* Nicknames: 
+* Gender: 
+* Age: 
+* Birth Place: 
+* Species: Human
+* Faction: [Imperial](https://github.com/braffles/Bloodreaver/wiki/Imperial)
+* Religion / Beliefs: 
 
-Darinor
+## Physical Appearance
+* Height: 
+* Weight: 
+* Frame / Build: 
+* Hair length: 
+* Hair color: 
+* Eye color: 
+* Complexion: 
+* Face size (broad, narrow, etc.): 
+* Voice type: 
+* Tattoo(s): 
+* Scar(s): 
+* Other notable accessories: 
 
-# Background
+## Abilities:
+* Magic: with a specialty in lightning
+* Weapons: 
+* Other skills: 
+* Combat range: 
+* Weakness: 
 
-# Faction
-
-Imperial
-
-# Abilities
-
-Magic with a specialty in lightning
+## History
