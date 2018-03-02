@@ -2,9 +2,9 @@
 
 ***
 * [Imperial Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
-* [Sandwalker Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
-* [Crusader Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
-* [Barbarian Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
-* [Fae Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
+* [Sandwalker Capital](https://github.com/braffles/Bloodreaver/wiki/Sandwalker-Capital)
+* [Crusader Capital](https://github.com/braffles/Bloodreaver/wiki/Crusader-Capital)
+* [Rhotgarr](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
+* [The Faelands](https://github.com/braffles/Bloodreaver/wiki/Faelands)
 * [The Depths](https://github.com/braffles/Bloodreaver/wiki/The-Depths)
 * [The Plains](https://github.com/braffles/Bloodreaver/wiki/The-Plains)
