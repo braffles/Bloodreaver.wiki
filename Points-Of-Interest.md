@@ -1,4 +1,4 @@
-> “Though civilization has existed for thousands of years, there are still many corners of Amaranth that have yet to be explored. Some are too dangerous to be charted by scholars, and others are simply cut off—by mountain ranges, searing deserts, hostile natives, or mind-rending horrors. What is known of Amaranth’s lands can be boiled down to the following, a list of places contested by king, matriarch, and commoner.”
+> “Though civilization has existed for thousands of years, there are still many corners of Erandyll that have yet to be explored. Some are too dangerous to be charted by scholars, and others are simply cut off—by mountain ranges, searing deserts, hostile natives, or mind-rending horrors. What is known of Erandyll’s lands can be boiled down to the following, a list of places contested by king, matriarch, and commoner.”
 
 ***
 * [Imperial Capital](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
