@@ -1,12 +1,5 @@
 > “Every tale needs a hero.”
 
 ***
-* Barbarians
-* Fae
-* Sandfarers
-* Shadow
-* Imperials
-* Crusaders
-* Centaur
-* Nagasi
-* Jade Empire
+* [Key Players](https://github.com/braffles/Bloodreaver/wiki/Key-Players)
+* [Minor Characters](https://github.com/braffles/Bloodreaver/wiki/Minor-Characters)
