@@ -2,6 +2,6 @@
 
 ***
 
-World Overview
-The Present Conflict
-Timeline
+* World Overview
+* The Present Conflict
+* Timeline
