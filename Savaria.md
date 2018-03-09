@@ -1,10 +1,10 @@
 ## Country
 
-Placeholder
+Savaria
 
 ## Capital City
 
-Placeholder
+Valentia
 
 ## Other cities
 
@@ -12,7 +12,7 @@ Placeholder
 
 ## People
 
-[Crusaders](https://github.com/braffles/Bloodreaver/wiki/Crusaders)
+[Valentians](https://github.com/braffles/Bloodreaver/wiki/Valentians)
 
 ## Colours
 
