@@ -12,7 +12,7 @@ Placeholder
 
 ## People
 
-[Jhodarr](https://github.com/braffles/Bloodreaver/wiki/Jhodarr)
+[Jhodal](https://github.com/braffles/Bloodreaver/wiki/Jhodal)
 
 ## Colours
 
