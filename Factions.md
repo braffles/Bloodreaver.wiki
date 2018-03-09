@@ -8,7 +8,7 @@ Amidst the intrigue, shifting goals, and temporary alliances, enemies often find
 
 ***
 * [The Arcadians](https://github.com/braffles/Bloodreaver/wiki/Arcadians)
-* [The Crusaders](https://github.com/braffles/Bloodreaver/wiki/Crusaders)
+* [The Valentians](https://github.com/braffles/Bloodreaver/wiki/Valentians)
 * [The Barbarians](https://github.com/braffles/Bloodreaver/wiki/Jhodal)
 * [The Sandwalkers](https://github.com/braffles/Bloodreaver/wiki/Sandwalkers)
 * [The Fae](https://github.com/braffles/Bloodreaver/wiki/Fae)
