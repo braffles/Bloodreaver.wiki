@@ -1,7 +1,7 @@
 # The Jodhal (The Primal)
 
 ## Who?
-Barbarians from the frozen lands north of Amaranth[ Placeholder]. Masters of both sea and star, they have been raiding foreign homesteads since a time before memory, mercilessly slaying entire villages, and feeding the dead to the valkryn[ Placeholder], who follow their ships like a looming shadow.
+Barbarians from the frozen lands north of Erandyll. Masters of both sea and star, they have been raiding foreign homesteads since a time before memory, mercilessly slaying entire villages, and feeding the dead to the valkryn[ Placeholder], who follow their ships like a looming shadow.
 
 ## What?
 Something has changed. The Jodhal no longer content themselves with lightning-fast raids. They have begun pressing inland, all the way to the Faeland, where they harvest the trees for the construction of new ships, and hunt down their enemies like rabid dogs.
