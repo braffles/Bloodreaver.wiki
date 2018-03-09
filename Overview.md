@@ -1,4 +1,4 @@
-> “The Age of Man began in death, a cataclysm that destroyed the immortal realm, drowning the world in magic. For centuries, what was left of humanity roamed the wastes, beset by creatures primal and strange. Beneath the shattered sky, a thousand flags and a thousand cities reached into the clouds, only to sink once more beneath the ash. Dominion, empire, and barbarian horde may stand strong today, but it is only a matter of time before they too are consumed. For the Age of Man is over…”
+> “The Age of Man began in death, a cataclysm that destroyed the immortal realm, drowning the world in magic. For centuries, what was left of humanity roamed the wastes, beset by creatures primal and strange. Beneath the shattered sky, a thousand flags and a thousand cities reached into the clouds, only to sink once more beneath the ash. Valentia, empire, and Jodhal may stand strong today, but it is only a matter of time before they too are consumed. For the Age of Man is over…”
 
 ***
 
