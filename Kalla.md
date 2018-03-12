@@ -1,6 +1,6 @@
 ## Basics
-* Name: Skalla [Placeholder]
-* Nicknames: N/A
+* Name: Kalla
+* Nicknames: The Huntress
 * Gender: Female
 * Age: 30
 * Birth Place: [Rhotgarr](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
