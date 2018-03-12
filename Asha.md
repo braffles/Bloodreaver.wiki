@@ -1,11 +1,11 @@
 ## Basics
-* Name: 
-* Nicknames: 
-* Gender: 
-* Age: 
-* Birth Place: [Rhotgarr](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
+* Name: Asha
+* Nicknames: Godess of Flame
+* Gender: Female
+* Age: 26
+* Birth Place: [Sandseas](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
 * Species: 
-* Faction: [Jodhal](https://github.com/braffles/Bloodreaver/wiki/Jodhal)
+* Faction: [Sandwalker](https://github.com/braffles/Bloodreaver/wiki/Sandwalker)
 * Religion / Beliefs: 
 
 ## Physical Appearance
