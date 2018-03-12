@@ -6,7 +6,7 @@
 
 ***
 * [Jeera](https://github.com/braffles/Bloodreaver/wiki/Jeera)
-* [Skalla](https://github.com/braffles/Bloodreaver/wiki/Skalla)
+* [Kalla](https://github.com/braffles/Bloodreaver/wiki/Kalla)
 * [Valdrang](https://github.com/braffles/Bloodreaver/wiki/Valdrang)
 * [Serewyn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
 * [Vexie](https://github.com/braffles/Bloodreaver/wiki/Vexie)
