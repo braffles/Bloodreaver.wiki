@@ -11,7 +11,7 @@
 * [Serewyn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
 * [Vexie](https://github.com/braffles/Bloodreaver/wiki/Vexie)
 * [Torrace](https://github.com/braffles/Bloodreaver/wiki/Torrace)
-* [Atasha](https://github.com/braffles/Bloodreaver/wiki/Atasha)
+* [Asha](https://github.com/braffles/Bloodreaver/wiki/Asha)
 * [Nash'Gul](https://github.com/braffles/Bloodreaver/wiki/Nash'Gul)
 * [Daanara](https://github.com/braffles/Bloodreaver/wiki/Daanara)
 * [Xeros](https://github.com/braffles/Bloodreaver/wiki/Xeros)
