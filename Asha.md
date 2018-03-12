@@ -5,7 +5,7 @@
 * Age: 26
 * Birth Place: [Sandseas](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
 * Species: 
-* Faction: [Sandwalker](https://github.com/braffles/Bloodreaver/wiki/Sandwalker)
+* Faction: [Sandwalker](https://github.com/braffles/Bloodreaver/wiki/Sandwalkers)
 * Religion / Beliefs: 
 
 ## Physical Appearance
