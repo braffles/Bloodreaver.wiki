@@ -1,5 +1,5 @@
 ## Basics
-* Name: [Placeholder]
+* Name: Valdrang
 * Nicknames: The Berserker
 * Gender: Male
 * Age: 28
