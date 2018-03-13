@@ -8,7 +8,7 @@
 * [Jeera](https://github.com/braffles/Bloodreaver/wiki/Jeera)
 * [Kalla](https://github.com/braffles/Bloodreaver/wiki/Kalla)
 * [Valdrang](https://github.com/braffles/Bloodreaver/wiki/Valdrang)
-* [Serewyn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
+* [Nelaeryn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
 * [Vexie](https://github.com/braffles/Bloodreaver/wiki/Vexie)
 * [Torrace](https://github.com/braffles/Bloodreaver/wiki/Torrace)
 * [Asha](https://github.com/braffles/Bloodreaver/wiki/Asha)
