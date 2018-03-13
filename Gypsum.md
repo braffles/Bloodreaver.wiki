@@ -1,6 +1,6 @@
 ## Basics
-* Name: 
-* Nicknames: 
+* Name: Gypsum
+* Nicknames: Gypsy
 * Gender: Female
 * Age: Ancient
 * Birth Place: [Faelands](https://github.com/braffles/Bloodreaver/wiki/Faelands)
@@ -30,4 +30,3 @@
 * Weakness: 
 
 ## History
-
