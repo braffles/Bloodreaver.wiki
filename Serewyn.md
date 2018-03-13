@@ -1,5 +1,5 @@
 ## Basics
-* Name: Placeholder
+* Name: Nelaeryn
 * Nicknames: 
 * Gender: Male
 * Age: Ancient
@@ -30,4 +30,3 @@
 * Weakness: Fire, axes
 
 ## History
-
