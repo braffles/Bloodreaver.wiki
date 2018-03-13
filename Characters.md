@@ -9,7 +9,7 @@
 * [Kalla](https://github.com/braffles/Bloodreaver/wiki/Kalla)
 * [Valdrang](https://github.com/braffles/Bloodreaver/wiki/Valdrang)
 * [Nelaeryn](https://github.com/braffles/Bloodreaver/wiki/Serewyn)
-* [Vexie](https://github.com/braffles/Bloodreaver/wiki/Vexie)
+* [Gypsum](https://github.com/braffles/Bloodreaver/wiki/Gypsum)
 * [Torrace](https://github.com/braffles/Bloodreaver/wiki/Torrace)
 * [Asha](https://github.com/braffles/Bloodreaver/wiki/Asha)
 * [Nash'Gul](https://github.com/braffles/Bloodreaver/wiki/Nash'Gul)
