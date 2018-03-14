@@ -1,10 +1,10 @@
 ## Basics
-* Name: 
-* Nicknames: 
-* Gender: 
-* Age: 
+* Name: Jorah
+* Nicknames: Ace
+* Gender: Male
+* Age: 32
 * Birth Place: 
-* Species: 
+* Species: Human
 * Faction: [Sandwalker](https://github.com/braffles/Bloodreaver/wiki/Sandwalker)
 * Religion / Beliefs: 
 
@@ -24,7 +24,7 @@
 ## Abilities:
 * Magic: No
 * Weapons: Crossbow
-* Other skills: Fencing
+* Other skills: Deadly accuracy with the crossbow, competent at swordplay
 * Combat range: Long
 * Weakness: Not exceptional at close range combat, no magic
 
