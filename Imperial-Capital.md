@@ -8,7 +8,25 @@ Placeholder
 
 ## Other cities
 
-Placeholder
+Esterbrook
+
+Valhall
+
+Highwyvern
+
+Newdale
+
+Castlebridge
+
+Aelhill
+
+Southwald
+
+Shadowbush
+
+Fallmarsh
+
+Jandale
 
 ## People
 
