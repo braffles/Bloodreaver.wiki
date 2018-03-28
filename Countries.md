@@ -3,7 +3,8 @@
 ***
 * [Imperial Country](https://github.com/braffles/Bloodreaver/wiki/Imperial-Capital)
 * [Sandwalker Country](https://github.com/braffles/Bloodreaver/wiki/Sandwalker-Capital)
-* [Savaria](https://github.com/braffles/Bloodreaver/wiki/Savaria)
+* [Valentia](https://github.com/braffles/Bloodreaver/wiki/Savaria)
+* [Valentia](https://github.com/braffles/Bloodreaver/wiki/Valentia)
 * [Rhotgarr](https://github.com/braffles/Bloodreaver/wiki/Rhotgarr)
 * [The Faelands](https://github.com/braffles/Bloodreaver/wiki/Faelands)
 * [The Depths](https://github.com/braffles/Bloodreaver/wiki/The-Depths)
