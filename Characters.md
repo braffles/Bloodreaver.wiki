@@ -23,5 +23,5 @@
 * [Khagas](https://github.com/braffles/Bloodreaver/wiki/Khagas)
 * [Blood Mage](https://github.com/braffles/Bloodreaver/wiki/Blood-Mage)
 * [God-King](https://github.com/braffles/Bloodreaver/wiki/God-King)
-* [Ningyo](https://github.com/braffles/Bloodreaver/wiki/Ningyo)
+* [Tochi](https://github.com/braffles/Bloodreaver/wiki/Ningyo)
 * [Septime](https://github.com/braffles/Bloodreaver/wiki/Septime)
