@@ -4,7 +4,7 @@ Valentia
 
 ## Capital City
 
-Savaria
+Valentia City
 
 ## Other cities
 
