@@ -4,11 +4,7 @@ Rhotgarr
 
 ## Capital City
 
-Placeholder
-
-## Other cities
-
-Placeholder
+There are no cities in Rhotgarr, only camps, and these do not linger in any given place for long.
 
 ## People
 
