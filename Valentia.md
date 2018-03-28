@@ -1,10 +1,10 @@
 ## Country
 
-Valentia
+The Dominion of Valentia
 
 ## Capital City
 
-Valentia City
+Valentia
 
 ## Other cities
 
